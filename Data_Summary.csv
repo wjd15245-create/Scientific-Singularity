@@ -1,0 +1,88 @@
+﻿ID,Mobility,PBTS,Pressure
+Xiao_2025,48.34,+0.05V @ 3600s (60°C),7.5 mTorr
+Wen_2024,38.0,+0.14V @ 1000s,null
+Shima_2025,92.4,+0.2V @ 21600s,null
+Su_2025,40.4,Not Reported (Focus on NBIS: -7.4V),null
+Kim_2025_VTFT,18.41,+0.7V @ 3600s,5 mTorr (IZO) / 10 mTorr (IGZO)
+Kang_2025,,+4.29V @ 5000s,5 mTorr
+Shi_2024,20.0,+0.14V @ 3600s,0.4 Pa
+Lee_2025,42.1,+0.1V @ 3600s,15 mTorr
+Kim_2024,39.82,+0.86V @ 3600s,5 mTorr
+1_Lv_2025_Enhanced electrical stability of IGZO.pdf,11.61,-0.02V @ 10000s,null
+2_Xiao_2025_Enhanced Carrier Transport and Stability.pdf,48.34,+0.05V @ 3600s,7.5 mTorr
+3_Weldemhret_2025_Evaluation of the high mobility and stability.pdf,36.0,+1.15V @ 7200s,"3 mTorr (ITZO), 5 mTorr (IGZO)"
+4_Lee_2022_Enhancement of the Electrical Performance.pdf,17.31,+0.42V @ 3600s (PBS),7.5 mTorr
+5_Baek_2022_Vertical oxide thin-film transistor.pdf,0.29,+0.1V @ 12000s,5 mTorr
+6_Su_2026_Performance enhancement of InSnZnO.pdf,50.51,null,0.1 Pa
+7_Lai_2025_Enhanced Mobility and Stability of Amorphous IZO.pdf,50.4,+0.29V @ 10000s,0.5 Pa
+8_Billah_2025_Multi-Channel Amorphous Oxide.pdf,67.1,+0.94V @ 3600s (60°C),null
+9_Lee_2022_Hydrogen-Doping-Enabled Boosting.pdf,85.9,"+0.42V @ 3600s (PBS, Room Temp)",2 mTorr
+10_Kim_2024_Improved mobility and bias stability.pdf,39.82,+0.86V @ 3600s,5 mTorr
+pssa.202300544.pdf,16.69,22.3V @ 3600s (70C),7.5 mTorr
+fmats.2025.1735405.pdf,11.66,-0.07V @ 10000s (125C),null
+apl.2024.133501.pdf,38.0,1.66V @ 1000s (70C),null
+mssp.2025.109879.pdf,37.3,0.21V @ 5000s (PBS),10 mTorr
+jallcom.2021.162308.pdf,46.5,-3.8V @ 10000s,null
+jos.2026.47.022304.pdf,13.24,1.7V @ 1800s (PBS),null
+led.2023.3303867.pdf,7.08,4.8V @ 5000s (50C),null
+Hwang_2025,1.12,+4.6V @ 10000s,null
+Park_2025,134.0,< 0.3V @ 1000s (100°C),3.7e-8 Torr (UHV Base Pressure)
+Choi_2025,3.13,+1.6V @ 10800s,null
+Park_2026,6.46,+3.31V @ 3600s,null
+Xiao_2025,48.34,+0.05V @ 3600s (60°C),7.5 mTorr
+Oh_2024,31.9,0.00V @ 3600s,null
+Kim_2025_APSUSC,38.9,-0.199V @ 3600s,null
+Son_2025,11.0,+0.5V @ 3600s,null
+Billah_2025,67.1,+0.94V @ 3600s,null
+Shin_2026,28.0,+0.12V @ 3600s,5 mTorr
+d3tc01379k.pdf,47.17,+1.4V @ 3600s,1 mTorr
+apsusc.2024.161320.pdf,22.3,null,null
+d5tc01349f.pdf,16.43,+7.2V @ 3600s,Atmospheric
+jiec.2024.05.046.pdf,45.7,+0.63V @ 3600s,760 Torr
+acsaelm.3c00431.pdf,8.2,+5.61V @ 3600s,null
+aelm.202400766.pdf,67.1,+0.94V @ 3600s,null
+mssp.2025.109369.pdf,14.21,+0.76V @ 2000s,null
+acsami.4c06708.pdf,16.12,+1.72V @ 10000s,5 mTorr
+vacuum.2023.112868.pdf,8.94,+0.91V @ 3600s,Atmospheric
+Kim_2024_JSTS_ZnO_TFTs,,,
+Gherendi_2024_Micromachines_ZnO_Paper_Transistors,25.0,,1-2 x 10^-2 mbar
+Wen_2024_APL_IGO_IGZO,38.0,+0.14V @ 1000s,
+Ryu_2025_APSUSC_ZnSnO,22.3,,
+Wei_2025_MSSP_ZnSnAlO,14.21,+0.76V @ 2000s,
+Zhang_2024_MicroNano_IGTO_IGZO,17.25,,2 mtorr
+Zhu_2023_JCP_Hf_In2O3,13.4,+0.28V @ 1800s,
+Avis_2025_Molecules_In2O3_Review,,,
+Liang_2025_Jallcom_Review,,,
+Jeon_2025_SoftSci_Review,,,
+Choi_2025_Low-temperature hybrid microwave annealing,30.75,2.97V @ 10000s,4 mTorr
+Yoon_2014_Study of Nitrogen High-Pressure Annealing,8.82,4.50V @ 15000s,
+Chen_2025_Ultra-low temperature ozone annealing,4.2,1.5V @ 3600s,"4 Pa, then 8 Pa"
+Thazin_2025_Solid-State Laser Annealing,0.98,,Not Applicable (Solution Process)
+Yoo_2023_High-pressure H2O post-annealing,12.0,0.43V @ 4000s,
+Kim_2023_Atomic layer deposition for nanoscale,113.0,,
+Oh_2023_Influence of Channel Surface with Ozone Annealing,5.7,1.0V @ 10000s,0.67 Pa
+Oh_2025_Impact of atomic layer deposition supercycle,47.4,-0.67V @ 3600s,0.76 Torr
+Perumallapelli_2025_Scalable Solution-Processed a-InZnSnO,15.69,0.10V @ 3600s,Not Applicable (Solution Process)
+Lee_2025_Enabling low-temperature processing of amorphous SiZnSnO,15.22,2.01V @ 7200s,12 mTorr
+Ren_2022_JPhysD_SnOx,5.57,,
+Xu_2014_APL_IGZO,2.8,,≈10-6 Torr (for contacts)
+Kim_2025_MSSP_IGTO,17.93,3.7V @ 3000s,3e-3 Torr
+Wang_2024_ApSurfSci_In2O3,5.06,9.1V @ 1000s,
+Sheng_2016_ACSAMI_IZO,42.1,+1.0V @ 3600s,N/A
+Liu_2025_ACSAMI_ZnO,16.6,0.5V @ 10000s,
+Hanifah_2023_ACSAEM_IZO,31.12,-0.3V @ 2000s,5 Pa (during plasma)
+Kil_2024_IEEE_PolySi,44.6,0.92V @ 4000s (HCI),10 bar
+Shi_2023_JoS_Review,,,
+Jeon_2025_SoftSci_Review,,,
+Lu_2023,113.8,Not Reported,7.52 mTorr
+Wen_2024_apl-124-133501,38.0,+0.14V @ 1000s,null
+Welk_2022_PhysRevApplied.17.024007,30.0,null,null
+Jeon_2010_DeAOTS_Thesis,23.5,null,null
+Yoo_2024_aelm.202300906,8.0,null,7e-3 Torr
+Yoon_2023_micromachines-14-01596-v2,3.5,null,null
+Franke_2025_aelm.202500527,,null,null
+Kim_2012_ACS_Appl_Mater_Interfaces,48.0,-1.18V @ 10800s,
+Zhang_2024_Appl_Phys_Rev,31.0,,10 mTorr O2
+Wen_2024_Appl_Phys_Lett,38.0,+1.66V @ 1000s,
+Jeon_2010_Thesis_Kookmin_Univ,23.5,,
+Lu_2023_J_Semicond,113.8,,1.5-7.52 mTorr
